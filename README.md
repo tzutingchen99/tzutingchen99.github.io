@@ -37,9 +37,9 @@ lucy-cv/
 
 ### 步驟
 
-1. 在 GitHub 建立 repo（建議名稱：`tzutingchen99.github.io`，這樣會自動成為首頁網域）
+1. 在 GitHub 建立 repo（這份專案用 `lucy-cv`，網址會是 `https://tzutingchen99.github.io/lucy-cv/`）。
 
-   或任意名稱如 `cv`，網址會是 `https://tzutingchen99.github.io/cv/`。
+   若想成為個人首頁（根網域 `tzutingchen99.github.io/`），repo 名要叫 `tzutingchen99.github.io`。
 
 2. 推上去：
 
@@ -47,7 +47,7 @@ lucy-cv/
    cd ~/Desktop/lucy-cv
    git add .
    git commit -m "init: editorial CV"
-   git remote add origin git@github.com:tzutingchen99/tzutingchen99.github.io.git
+   git remote add origin git@github.com:tzutingchen99/lucy-cv.git
    git push -u origin main
    ```
 
@@ -57,7 +57,7 @@ lucy-cv/
    - **Branch**: `main` / `/ (root)`
    - Save
 
-4. 等 1–2 分鐘，網站會在 `https://tzutingchen99.github.io/` 上線。
+4. 等 1–2 分鐘，網站會在 `https://tzutingchen99.github.io/lucy-cv/` 上線。
 
 ### 自訂網域（可選）
 
