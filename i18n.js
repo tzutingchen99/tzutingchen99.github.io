@@ -73,6 +73,7 @@ const I18N = {
     "contact.github": "GitHub",
     "contact.linkedin": "LinkedIn",
     "contact.threads": "Threads",
+    "contact.notes": "QA Notes",
 
     "export.print": "Print",
     "export.pdf": "PDF",
@@ -141,6 +142,7 @@ const I18N = {
     "contact.github": "GitHub",
     "contact.linkedin": "LinkedIn",
     "contact.threads": "Threads",
+    "contact.notes": "QA 筆記",
 
     "export.print": "列印",
     "export.pdf": "PDF",
