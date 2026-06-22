@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lucy — QA Engineer</title>
+    <meta
+      name="description"
+      content="Lucy — QA Engineer. Automation and AI-assisted testing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // Early theme detection to avoid flash
+      (function () {
+        var saved = localStorage.getItem("cv-theme");
+        var prefersDark =
+          window.matchMedia &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : prefersDark
+          ? "dark"
+          : "light";
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="grid">
+      <!-- ─── HEADER STRIP ──────────────────────────────────── -->
+      <header class="strip" role="banner">
+        <span class="strip__item" data-i18n="strip.cv">CV</span>
+        <span class="strip__item" data-i18n="strip.name">Lucy</span>
+        <span class="strip__item" data-i18n="strip.role">QA Engineer</span>
+        <div class="lang" role="group" aria-label="Language">
+          <button
+            type="button"
+            class="lang__btn"
+            data-lang="en"
+            aria-label="English"
+          >
+            EN
+          </button>
+          <span class="lang__sep" aria-hidden="true">·</span>
+          <button
+            type="button"
+            class="lang__btn"
+            data-lang="zh"
+            aria-label="繁體中文"
+          >
+            繁
+          </button>
+        </div>
+        <div class="theme" role="group" aria-label="Theme">
+          <button
+            type="button"
+            class="theme__btn"
+            data-theme="light"
+            aria-label="Light theme"
+          >
+            ○
+          </button>
+          <span class="theme__sep" aria-hidden="true">·</span>
+          <button
+            type="button"
+            class="theme__btn"
+            data-theme="dark"
+            aria-label="Dark theme"
+          >
+            ●
+          </button>
+        </div>
+        <div class="export" role="group" aria-label="Export">
+          <button
+            type="button"
+            class="export__btn"
+            data-export="print"
+            data-i18n="export.print"
+            aria-label="Print"
+          >
+            Print
+          </button>
+          <span class="export__sep" aria-hidden="true">·</span>
+          <button
+            type="button"
+            class="export__btn"
+            data-export="pdf"
+            data-i18n="export.pdf"
+            aria-label="Download PDF"
+          >
+            PDF
+          </button>
+        </div>
+      </header>
+
+      <!-- ─── HERO ──────────────────────────────────────────── -->
+      <section class="hero" aria-label="Cover">
+        <h1 class="hero__name" data-i18n="hero.name">Lucy</h1>
+        <p class="hero__tag" data-i18n-html="hero.tag">
+          QA Engineer<br />
+          Automation,<br />
+          AI-assisted&nbsp;Testing.
+        </p>
+        <dl class="hero__meta">
+          <div>
+            <dt data-i18n="meta.based.label">Based in</dt>
+            <dd data-i18n="meta.based.value">Taipei, TW</dd>
+          </div>
+          <div>
+            <dt data-i18n="meta.work.label">Working at</dt>
+            <dd data-i18n="meta.work.value">BitoPro</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ─── 01 ABOUT ──────────────────────────────────────── -->
+      <section class="block" id="about">
+        <span class="block__num">01</span>
+        <h2 class="block__label" data-i18n="block.about">About</h2>
+        <div class="block__body">
+          <p class="prose" data-i18n-html="about.p1">
+            QA engineer at <strong>BitoPro</strong>. Joined as an intern
+            in 2021 and grew into the role over five years — from running
+            test cases, to designing the automation that runs them.
+          </p>
+          <p class="prose" data-i18n="about.p2">
+            My day-to-day spans web, app, and API automation, k6
+            performance scenarios, and lately, AI-assisted tools that
+            handle the repetitive parts of testing. I care about tests
+            that hold up over time — ones written to assert intent, not
+            implementation.
+          </p>
+        </div>
+      </section>
+
+      <!-- ─── 02 STACK ──────────────────────────────────────── -->
+      <section class="block" id="stack">
+        <span class="block__num">02</span>
+        <h2 class="block__label" data-i18n="block.stack">Stack</h2>
+        <div class="block__body">
+          <dl class="stack">
+            <div class="stack__multi">
+              <dt data-i18n="stack.auto.label">Automation</dt>
+              <dd>
+                Robot Framework
+                <span class="stack__lib"
+                  >Appium &middot; Selenium &middot; Python</span
+                >
+              </dd>
+              <dd>
+                Locust
+                <span class="stack__lib">Python</span>
+              </dd>
+              <dd>
+                Jest
+                <span class="stack__lib">JavaScript</span>
+              </dd>
+            </div>
+            <div>
+              <dt data-i18n="stack.api.label">API &amp; Contract</dt>
+              <dd>Postman</dd>
+              <dd>REST &middot; WebSocket</dd>
+            </div>
+            <div>
+              <dt data-i18n="stack.perf.label">Performance</dt>
+              <dd>k6</dd>
+              <dd>JMeter &middot; Lighthouse</dd>
+            </div>
+            <div>
+              <dt data-i18n="stack.ai.label">AI tooling</dt>
+              <dd>Claude Code</dd>
+              <dd>MCP &middot; prompt eng.</dd>
+            </div>
+            <div>
+              <dt data-i18n="stack.data.label">Data</dt>
+              <dd>MySQL</dd>
+              <dd>Redis &middot; SQL</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ─── 03 EXPERIENCE ─────────────────────────────────── -->
+      <section class="block" id="experience">
+        <span class="block__num">03</span>
+        <h2 class="block__label" data-i18n="block.experience">Experience</h2>
+        <div class="block__body">
+          <ol class="roles">
+            <li class="role">
+              <div class="role__when">
+                <span class="role__year">2024.02</span>
+                <span class="role__bar" aria-hidden="true"></span>
+                <span
+                  class="role__year role__year--now"
+                  data-i18n="role.now"
+                  >Now</span
+                >
+                <span
+                  class="role__duration"
+                  data-start="2024-02"
+                ></span>
+              </div>
+              <div class="role__what">
+                <h3 data-i18n="role.current.title">QA Engineer</h3>
+                <p class="role__org" data-i18n="role.current.org">
+                  BitoPro &middot; Taipei
+                </p>
+                <ul>
+                  <li data-i18n="role.current.b1">
+                    Improved the Robot Framework test architecture.
+                  </li>
+                  <li data-i18n="role.current.b2">
+                    Designed k6 performance scenarios for the matching
+                    engine.
+                  </li>
+                  <li data-i18n="role.current.b3">
+                    Worked across teams on release quality — release
+                    checklists and sign-off rounds across web, app, and
+                    API surfaces.
+                  </li>
+                  <li data-i18n="role.current.b4">
+                    Built internal QA tools on Claude Code &amp; MCP —
+                    spec review and automated Jenkins test runs.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="role">
+              <div class="role__when">
+                <span class="role__year">2021.06</span>
+                <span class="role__bar" aria-hidden="true"></span>
+                <span class="role__year">2024.02</span>
+                <span
+                  class="role__duration"
+                  data-start="2021-06"
+                  data-end="2024-02"
+                ></span>
+              </div>
+              <div class="role__what">
+                <h3 data-i18n="role.junior.title">Junior QA Engineer</h3>
+                <p class="role__org" data-i18n="role.junior.org">
+                  BitoPro &middot; Taipei
+                </p>
+                <ul>
+                  <li data-i18n="role.junior.b1">
+                    Led project testing, including the creation of test
+                    plans and error tracking.
+                  </li>
+                  <li data-i18n="role.junior.b2">
+                    Designed and implemented web and app UI automation test
+                    cases with Robot Framework.
+                  </li>
+                  <li data-i18n="role.junior.b3">
+                    Expanded test suite with regression test cases to
+                    ensure comprehensive coverage.
+                  </li>
+                  <li data-i18n="role.junior.b4">
+                    Executed tests encompassing integration and exploratory
+                    testing.
+                  </li>
+                  <li data-i18n="role.junior.b5">
+                    Implemented daily build tests in Jenkins for ongoing
+                    validation, reducing manual test efforts by
+                    approximately two hours per test case.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="role">
+              <div class="role__when">
+                <span class="role__year">2021.01</span>
+                <span class="role__bar" aria-hidden="true"></span>
+                <span class="role__year">2021.06</span>
+                <span
+                  class="role__duration"
+                  data-start="2021-01"
+                  data-end="2021-06"
+                ></span>
+              </div>
+              <div class="role__what">
+                <h3 data-i18n="role.intern.title">QA Intern</h3>
+                <p class="role__org" data-i18n="role.intern.org">
+                  BitoPro &middot; Taipei
+                </p>
+                <ul>
+                  <li data-i18n="role.intern.b1">
+                    Acted as a bridge between engineering departments.
+                  </li>
+                  <li data-i18n="role.intern.b2">
+                    Designed 80% of test cases for BitoEx and BitoPro web
+                    applications.
+                  </li>
+                  <li data-i18n="role.intern.b3">
+                    Executed regression tests before each new version
+                    release.
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ─── 04 EDUCATION ──────────────────────────────────── -->
+      <section class="block" id="education">
+        <span class="block__num">04</span>
+        <h2 class="block__label" data-i18n="block.education">Education</h2>
+        <div class="block__body">
+          <dl class="edu">
+            <div class="edu__item">
+              <dt>2017.09 — 2021.06</dt>
+              <dd data-i18n-html="edu.ncnu">
+                <strong>National Chi Nan University</strong><br />
+                Puli, Nantou, TW
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ─── 05 CONTACT ────────────────────────────────────── -->
+      <section class="block block--contact" id="contact">
+        <span class="block__num">05</span>
+        <h2 class="block__label" data-i18n="block.contact">Contact</h2>
+        <div class="block__body">
+          <ul class="contact">
+            <li>
+              <span class="contact__key" data-i18n="contact.email">Email</span>
+              <a href="mailto:tzu880501@gmail.com">tzu880501@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact__key" data-i18n="contact.github"
+                >GitHub</span
+              >
+              <a
+                href="https://github.com/tzutingchen99"
+                target="_blank"
+                rel="noopener"
+                >github.com/tzutingchen99
+                <span class="contact__arrow" aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <span class="contact__key" data-i18n="contact.linkedin"
+                >LinkedIn</span
+              >
+              <a
+                href="https://www.linkedin.com/in/ttc2024"
+                target="_blank"
+                rel="noopener"
+                >linkedin.com/in/ttc2024
+                <span class="contact__arrow" aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <span class="contact__key" data-i18n="contact.threads"
+                >Threads</span
+              >
+              <a
+                href="https://www.threads.com/@qauluru"
+                target="_blank"
+                rel="noopener"
+                >threads.com/@qauluru
+                <span class="contact__arrow" aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ─── FOOTER STRIP ──────────────────────────────────── -->
+      <footer class="strip strip--foot" role="contentinfo">
+        <span class="strip__item" data-i18n="strip.name">Lucy</span>
+        <span class="strip__item" data-i18n="strip.cv_year">CV / 2026</span>
+        <span class="strip__item" data-i18n="strip.built">HTML + CSS</span>
+        <span class="strip__item strip__item--end" data-i18n="strip.end"
+          >END</span
+        >
+      </footer>
+    </div>
+
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js"
+    ></script>
+    <script src="i18n.js"></script>
+  </body>
+</html>
